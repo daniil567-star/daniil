@@ -74,6 +74,5 @@
 - [Функциональные и нефункциональные требования](docs/requirements.md)
 - [Архитектура системы](docs/architecture.md)
 - [Модель базы данных](docs/database.md)
-- [ER-модель](docs/erd.md)
 - [Экранные прототипы](prototypes/README.md)
 - [Учебные примеры C++](examples/)
